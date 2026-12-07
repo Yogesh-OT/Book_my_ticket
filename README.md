@@ -10,7 +10,7 @@ A lightweight, robust, and clean desktop Movie Ticket Booking System built in pu
 - **Customer (Patron):** Logs in with their name and phone number to browse currently screening movies, select show timings, choose seats in real time from an interactive 5x8 visual seat grid, generate booking confirmation tickets, and review/cancel past reservations.
 - **Administrator:** Logs in with a fixed administrative credential (`admin123`) to manage the movie catalog (adding/removing movies and screening schedules) and audit all customer bookings across the entire system.
 
-### Technology Stack
+### Technology Stack of our project
 - **Language:** Pure Java (JDK 17 or higher; tested on JDK 26)
 - **GUI Framework:** Java Swing (`javax.swing.*`) and AWT (`java.awt.*`)
 - **Persistence:** Local Flat-File CSV Storage (`data/movies.txt`, `data/bookings.txt`) via Java standard I/O (`BufferedReader`, `BufferedWriter`)
